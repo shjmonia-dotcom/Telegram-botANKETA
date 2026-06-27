@@ -1,0 +1,41 @@
+2026-06-27 18:19:12,535 [INFO] __main__: Webhook deleted on startup
+2026-06-27 18:19:12,562 [INFO] __main__: Database initialized
+2026-06-27 18:19:12,562 [INFO] aiogram.dispatcher: Start polling
+2026-06-27 18:19:12,876 [INFO] aiogram.dispatcher: Run polling for bot @GeoHouseAnket_bot id=8899339013 - 'GeoHouse'
+2026-06-27 18:19:15,213 [INFO] aiogram.event: Update id=590214888 is handled. Duration 599 ms by bot id=8899339013
+2026-06-27 18:19:17,482 [INFO] aiogram.event: Update id=590214889 is handled. Duration 297 ms by bot id=8899339013
+2026-06-27 18:19:20,156 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=Максим
+2026-06-27 18:19:20,277 [INFO] aiogram.event: Update id=590214890 is handled. Duration 121 ms by bot id=8899339013
+2026-06-27 18:19:21,612 [INFO] aiogram.event: Update id=590214891 is handled. Duration 313 ms by bot id=8899339013
+2026-06-27 18:19:23,489 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=Kitajami
+2026-06-27 18:19:23,668 [INFO] aiogram.event: Update id=590214892 is handled. Duration 179 ms by bot id=8899339013
+2026-06-27 18:19:24,796 [INFO] aiogram.event: Update id=590214893 is handled. Duration 161 ms by bot id=8899339013
+2026-06-27 18:19:25,890 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=15
+2026-06-27 18:19:25,993 [INFO] aiogram.event: Update id=590214894 is handled. Duration 104 ms by bot id=8899339013
+2026-06-27 18:19:28,378 [INFO] aiogram.event: Update id=590214895 is handled. Duration 405 ms by bot id=8899339013
+2026-06-27 18:19:29,902 [INFO] aiogram.event: Update id=590214896 is handled. Duration 204 ms by bot id=8899339013
+2026-06-27 18:19:31,947 [INFO] aiogram.event: Update id=590214897 is handled. Duration 545 ms by bot id=8899339013
+2026-06-27 18:39:34,161 [INFO] __main__: Webhook deleted on startup
+2026-06-27 18:39:34,171 [INFO] __main__: Database initialized
+2026-06-27 18:39:34,171 [INFO] aiogram.dispatcher: Start polling
+2026-06-27 18:39:34,226 [INFO] aiogram.dispatcher: Run polling for bot @GeoHouseAnket_bot id=8899339013 - 'GeoHouse'
+2026-06-27 18:39:38,406 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=/start
+2026-06-27 18:39:38,658 [INFO] aiogram.event: Update id=590214921 is handled. Duration 252 ms by bot id=8899339013
+2026-06-27 18:39:45,876 [INFO] aiogram.event: Update id=590214922 is handled. Duration 180 ms by bot id=8899339013
+2026-06-27 18:39:47,148 [INFO] aiogram.event: Update id=590214923 is handled. Duration 74 ms by bot id=8899339013
+2026-06-27 18:39:49,016 [INFO] aiogram.event: Update id=590214924 is handled. Duration 248 ms by bot id=8899339013
+2026-06-27 18:39:52,070 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=Макс
+2026-06-27 18:39:52,173 [INFO] aiogram.event: Update id=590214925 is handled. Duration 104 ms by bot id=8899339013
+2026-06-27 18:39:53,896 [INFO] aiogram.event: Update id=590214926 is handled. Duration 410 ms by bot id=8899339013
+2026-06-27 18:39:56,114 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=Kitajami
+2026-06-27 18:39:56,420 [INFO] aiogram.event: Update id=590214927 is handled. Duration 307 ms by bot id=8899339013
+2026-06-27 18:39:58,163 [INFO] aiogram.event: Update id=590214928 is handled. Duration 210 ms by bot id=8899339013
+2026-06-27 18:40:00,360 [INFO] bot.middlewares.logging_middleware: Incoming message: user_id=6862177410 username=DeadMinyak text=15
+2026-06-27 18:40:00,531 [INFO] aiogram.event: Update id=590214929 is handled. Duration 172 ms by bot id=8899339013
+2026-06-27 18:40:02,365 [INFO] aiogram.event: Update id=590214930 is handled. Duration 196 ms by bot id=8899339013
+2026-06-27 18:40:05,006 [INFO] aiogram.event: Update id=590214931 is handled. Duration 667 ms by bot id=8899339013
+2026-06-27 18:40:14,925 [INFO] aiogram.event: Update id=590214932 is not handled. Duration 1 ms by bot id=8899339013
+2026-06-27 18:40:18,434 [INFO] aiogram.event: Update id=590214933 is not handled. Duration 1 ms by bot id=8899339013
+2026-06-27 18:40:18,828 [INFO] aiogram.event: Update id=590214934 is handled. Duration 306 ms by bot id=8899339013
+2026-06-27 18:40:21,227 [INFO] aiogram.event: Update id=590214935 is handled. Duration 313 ms by bot id=8899339013
+2026-06-27 18:40:23,930 [INFO] aiogram.event: Update id=590214936 is handled. Duration 269 ms by bot id=8899339013
